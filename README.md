@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/hakuxyz/hakuxyz/refs/heads/main/1.jpg" alt="profile banner"/>
+<img src="https://raw.githubusercontent.com/hakuxyz/hakuxyz/refs/heads/main/1.gif" alt="profile banner"/>
 
 <h1 align="center">Haku</h1>
 
@@ -15,4 +15,4 @@ Two things I've made:
 - [pdfq](https://github.com/hakuxyz/pdfq): PDF search that works like pdfgrep, but uses all your cores.
 - [rustdrop](https://github.com/hakuxyz/rustdrop): send files to another machine on your LAN, no cloud in the middle.
 
-If you want to talk about Rust or cats, the links above work.
+If you want to contact me, the links above work.
