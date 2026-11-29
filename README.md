@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/hakuxyz/hakuxyz/refs/heads/main/1.gif" alt="profile banner"/>
+<img src="https://raw.githubusercontent.com/hakuxyz/hakuxyz/refs/heads/main/1.jpg" alt="profile banner"/>
 
 <h1 align="center">Haku</h1>
 
