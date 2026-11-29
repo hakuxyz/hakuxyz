@@ -1,7 +1,8 @@
 <img src="https://raw.githubusercontent.com/hakuxyz/hakuxyz/refs/heads/main/1.gif" alt="profile banner"/>
 
-<h1 align="center">Hi, I'm Haku</h1>
-<p align="center">I build digital things that feel intentional. Developer, designer, and perpetual learner.</p>
+<h1 align="center">Haku</h1>
+
+<p align="center">I write Rust tools for the terminal and plugins for Discord clients.</p>
 
 <p align="center">
   <a href="https://github.com/hakuxyz"><img src="https://img.shields.io/badge/-GitHub-0e2a47?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub"/></a>
@@ -9,69 +10,38 @@
   <a href="https://twitter.com/syn_acc"><img src="https://img.shields.io/badge/-Twitter-0e2a47?style=for-the-badge&logo=x&logoColor=ffffff" alt="Twitter"/></a>
 </p>
 
-<details>
-<summary>About me</summary>
+## What I'm doing now
 
-I spend my time turning ideas into working software. Most of my days are split between writing clean code, designing interfaces that make sense, and figuring out how things work under the hood.
+Most of these started because I wanted a tool I use every day to behave better.
 
-I care about accessibility, performance, and shipping things that actually get used. When I'm not in front of a screen, you'll find me reading, sketching, or getting lost in a good story.
+- [awk](https://github.com/hakuxyz/awk) is a Rust rewrite meant to replace the system awk. It covers POSIX awk, the GNU extensions that turn up in real scripts, Unicode aware fields, and the `strnum` rules that are easy to get wrong.
+- [pdfq](https://github.com/hakuxyz/pdfq) searches PDFs in parallel but keeps pdfgrep's flags and exit codes, so existing commands keep working.
+- [rustdrop](https://github.com/hakuxyz/rustdrop) moves files between machines on the same LAN. mDNS discovery, encrypted transfer, trust codes, and a BLAKE3 check at the end. No cloud, no account.
+- [ytop](https://github.com/hakuxyz/ytop) is a maintained fork of a system monitor that had gone quiet. It now works on FreeBSD, has process filtering and mouse support, and uses ratatui.
+- [tox-tui](https://github.com/hakuxyz/tox-tui) is a terminal client for Tox. The old desktop clients are mostly abandoned.
+- [valenced-plugins](https://github.com/hakuxyz/valenced-plugins) is a repo of plugins for the Valenced mobile Discord client. Some are ports, some are things I wanted, like Compact Mode, Server Notes and FixLinks.
 
-Currently exploring:
-- Modern frontend architecture
-- Design systems and component libraries
-- Open source contribution
-- Better developer tooling
+I also spend time in other people's repos. Recent PRs include a path fix for [nevi](https://github.com/anthonyamaro15/nevi/pull/477), benchmark manifests in [Lattice_Fluid_Dynamics](https://github.com/MarcosAsh/Lattice_Fluid_Dynamics/pull/262), the timeout display plugin in [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird/pull/69), Clear URLs in [Valenced](https://github.com/Valenced/valenced-community-plugins/pull/22), and a Valenced port of Spoiler All Media for [kacpi4243](https://github.com/kacpi4243/SpoilerAllMedia/pull/1). My sremap extractor was closed after the maintainer merged a similar one and credited me.
 
-</details>
+## How I work
 
-<details>
-<summary>Tech stack</summary>
+I like matching the behavior of the tool being replaced. Flags, output, exit codes and strange edge cases matter more to me than a new interface. If a fix belongs upstream, I send it there instead of keeping a fork around.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-0e2a47?style=for-the-badge&logo=javascript&logoColor=ffffff"/>
-  <img src="https://img.shields.io/badge/TypeScript-0e2a47?style=for-the-badge&logo=typescript&logoColor=ffffff"/>
-  <img src="https://img.shields.io/badge/React-0e2a47?style=for-the-badge&logo=react&logoColor=ffffff"/>
-  <img src="https://img.shields.io/badge/Next.js-0e2a47?style=for-the-badge&logo=nextdotjs&logoColor=ffffff"/>
-  <img src="https://img.shields.io/badge/Node.js-0e2a47?style=for-the-badge&logo=node.js&logoColor=ffffff"/>
-  <img src="https://img.shields.io/badge/Python-0e2a47?style=for-the-badge&logo=python&logoColor=ffffff"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-0e2a47?style=for-the-badge&logo=postgresql&logoColor=ffffff"/>
-  <img src="https://img.shields.io/badge/Tailwind CSS-0e2a47?style=for-the-badge&logo=tailwindcss&logoColor=ffffff"/>
-  <img src="https://img.shields.io/badge/Git-0e2a47?style=for-the-badge&logo=git&logoColor=ffffff"/>
-  <img src="https://img.shields.io/badge/Docker-0e2a47?style=for-the-badge&logo=docker&logoColor=ffffff"/>
-</p>
+Away from code: cats, reading and sketching. My location is `127.0.0.1`.
 
-</details>
+## Stack
 
-<details>
-<summary>GitHub stats</summary>
+Rust for most things. TypeScript for the Valenced plugins. A bit of C# for [YandereSimPerfPatch](https://github.com/hakuxyz/YandereSimPerfPatch), which makes an old game run better on weak hardware. Ruby for the [homebrew tap](https://github.com/hakuxyz/homebrew-tap).
+
+## Numbers
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=hakuxyz&show_icons=true&theme=darkblue&title_color=ffffff&text_color=d9e2ec&icon_color=00e5ff&bg_color=01050b&hide_border=true" alt="GitHub stats" width="48%"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=hakuxyz&layout=compact&theme=darkblue&title_color=ffffff&text_color=d9e2ec&bg_color=01050b&hide_border=true" alt="Top languages" width="48%"/>
 </p>
 
-</details>
-
-<details>
-<summary>Recent activity</summary>
-
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=hakuxyz&theme=react-dark&bg_color=01050b&color=00e5ff&line=ffffff&point=ffffff&hide_border=true&area=true" alt="Activity graph" width="100%"/>
 </p>
 
-</details>
-
-<details>
-<summary>Let's connect</summary>
-
-<p align="center">
-  I'm always open to good conversations, collaboration, and feedback. Reach out anytime -- I'd love to hear from you.
-</p>
-
-</details>
-
----
-
-<p align="center">
-  Thanks for stopping by. Hope you find something interesting here.
-</p>
+If you want to talk about command line tools, plugins or cats, the links at the top work.
