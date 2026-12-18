@@ -7,7 +7,6 @@
 <p align="center">
   <a href="https://github.com/hakuxyz"><img src="https://img.shields.io/badge/-GitHub-0e2a47?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub"/></a>
   <a href="mailto:hakuu@national.shitposting.agency"><img src="https://img.shields.io/badge/-Email-0e2a47?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email"/></a>
-  <a href="https://twitter.com/syn_acc"><img src="https://img.shields.io/badge/-Twitter-0e2a47?style=for-the-badge&logo=x&logoColor=ffffff" alt="Twitter"/></a>
 </p>
 
 Two things I've made:
